@@ -8,7 +8,8 @@ app = Flask(__name__)
 # the home page
 @app.route("/")
 def index():
-    return render_template("index.html")
+    user = {'username': 'Barbara'}
+    return render_template("index.html", title='Home', user=user)
 
 if __name__ in "__main__":
     app.run(debug=True)
